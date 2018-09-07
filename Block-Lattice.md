@@ -4,6 +4,6 @@ Balances are transferred between blockchains through **send** and **receive** bl
 
 Distributed agreements like Proof-of-Work or Proof-of-Stake are unnecessary, since the account owner has authoritative control over transactions.
 
-![Transaction animation](https://github.com/mikroncoin/mikron_node/master/images/transaction.gif)
+![Transaction animation](https://github.com/mikroncoin/mikron_node/raw/master/images/transaction.gif)
 
 See also: [[Double spending and confirmation]] for handling of misbehaved clients.

@@ -1,3 +1,5 @@
+![Logo](https://github.com/mikroncoin/mikron_node/raw/master/images/mikron_logo_white.svg
+
 **Mikron** is a decentralized block-lattice digital currency with fast and cheap transactions, 
 mainly targeting reward points handling.  https://mikron.io
 

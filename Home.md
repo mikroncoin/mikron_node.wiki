@@ -3,6 +3,6 @@
 **Mikron** is a decentralized block-lattice digital currency with fast and cheap transactions, 
 mainly targeting reward points handling.  The website is [Mikron.io](https://mikron.io).
 
-Mikron is based on the great [**Nano**](About-Nano) (by Colin LeMahieu; [nano.org](https://nano.org)).
+Mikron is based on the great [**Nano** currency](About-Nano) (by Colin LeMahieu; [nano.org](https://nano.org)).
 
 Mikron features instant transaction confirmation and has an incredibly low energy footprint.

@@ -4,6 +4,7 @@ Blockchain:
 * Blocks include creation time
 * Genesis block type is state block (not legacy open block)
 * Genesis address is different (and matching public+private keys)
+* Slightly different PoW difficulty threshold
 
 Network protocol and peering:
 * Default [port](Port-Numbers) is 7042

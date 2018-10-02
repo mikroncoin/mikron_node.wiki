@@ -15,7 +15,8 @@ Get the sources of mikron_node:
 Required libraries:
 
 * **Boost** -- Popular C++ library.
-* **QT** -- Cross-platform UI widget library, used by the development wallet.
+* **QT** -- Optional, needed for the development wallet with GUI.  Cross-platform UI widget library.
+* **OpenSSL** -- Optional, needed for the secure RPC option.
 
 Required build tools:
 
@@ -59,6 +60,14 @@ CMake flag is needed in the form: -DBOOST_ROOT=c:\dir\boost.src\[boost]
 
 CMake flag is needed in the form: -DQt5_DIR=c:\Qt\5.11.1\msvc2015_64\lib\cmake\Qt5
 
+# OpenSSL
+
+* OpenSSL is needed only if secure RPC is used
+* Min. OpenSSL 1.0 is needed 
+* (Windows) Install from here
+
+CMAke flag if needed in the form: -DOPENSSL_ROOT_DIR="c:\path\OpenSSL-Win64" -DRAIBLOCKS_SECURE_RPC=ON
+
 # CMake variables (cmake -DVARNAME=VARVALUE)
 
 * CMAKE_BUILD_TYPE Release (default) or Debug
@@ -66,6 +75,7 @@ CMake flag is needed in the form: -DQt5_DIR=c:\Qt\5.11.1\msvc2015_64\lib\cmake\Q
 * RAIBLOCKS_GUI ON (to build GUI wallet)
 * BOOST_ROOT -- see above
 * Qt5_DIR -- see above
+* SSL support for secure RPC: RAIBLOCKS_SECURE_RPC=ON.  OPENSSL_ROOT_DIR also needed, see above.
 * ENABLE_AVX2 ON, optional PERMUTE_WITH_GATHER ON, optional PERMUTE_WITH_SHUFFLES ON (for CPU with AXV2 support, choose fastest method for your CPU with https://github.com/sneves/blake2-avx2/)
 * CRYPTOPP_CUSTOM ON (more conservative building of Crypto++ for wider range of systems)
 * BOOST_CUSTOM ON (use bundled FindBoost.cmake for boost 1.66 on Windows commit 8fd47b20dca0c9fc82c5c4d240432503d6fb11a4+)

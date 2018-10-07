@@ -64,7 +64,7 @@ CMake flag is needed in the form: -DQt5_DIR=c:\Qt\5.11.1\msvc2015_64\lib\cmake\Q
 
 * OpenSSL is needed only if secure RPC is used
 * Min. OpenSSL 1.0 is needed 
-* (Windows) Install from here
+* (Windows) Download from here  https://www.openssl.org/community/binaries.html
 
 CMAke flag if needed in the form: -DOPENSSL_ROOT_DIR="c:\path\OpenSSL-Win64" -DRAIBLOCKS_SECURE_RPC=ON
 

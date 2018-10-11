@@ -68,6 +68,11 @@ CMake flag is needed in the form: -DQt5_DIR=c:\Qt\5.11.1\msvc2015_64\lib\cmake\Q
 
 CMAke flag if needed in the form: -DOPENSSL_ROOT_DIR="c:\path\OpenSSL-Win64" -DRAIBLOCKS_SECURE_RPC=ON
 
+_Note on linking:_
+"c:\Program Files (x86)\OpenSSL-Win32\lib\VC\static\libssl32MT.lib"
+"c:\Program Files (x86)\OpenSSL-Win32\lib\VC\static\libcrypto32MT.lib"
+crypt32.lib
+
 # CMake variables (cmake -DVARNAME=VARVALUE)
 
 * CMAKE_BUILD_TYPE Release (default) or Debug

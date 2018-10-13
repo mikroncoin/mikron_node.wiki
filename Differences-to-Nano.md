@@ -1,4 +1,6 @@
-* Light node -- PLANNED
+* Continuous genesis (In Progress)
+* Light node (Planned)
+* Smaller balance representation (Planned)
 
 Blockchain:
 * Blocks include creation time

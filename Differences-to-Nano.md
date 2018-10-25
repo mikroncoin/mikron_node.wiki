@@ -5,7 +5,8 @@ Objectives, philosophy:
 
 Blockchain:
 * Compact [balance representation](https://github.com/mikroncoin/mikron_node/wiki/Amount-Balance-Representation)
-* Continuous Genesis, 'Manna'
+* [Continuous Genesis, 'Manna'](https://github.com/mikroncoin/mikron_node/wiki/Manna-(Continuous-Generation))
+* Address representation starts with '**mik_**'
 * Blocks include creation time
 * Genesis block type is state block (not legacy open block)
 * Genesis address is different (and matching public+private keys)
@@ -16,9 +17,6 @@ Network protocol and peering:
 * Default nodes ('node.mikron.io')
 * Protocol magic identifier is 'MI'
 * Block type in messages with blocks is not part of the common header, but message-specific
-
-Wallet:
-* Address representation starts with 'mik_'
 
 Software:
 * Data directory name ('MikronNode')

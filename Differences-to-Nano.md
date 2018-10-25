@@ -4,7 +4,7 @@ Objectives, philosophy:
 * Different main objectives -- community building, reward system.
 
 Blockchain:
-* Smaller [balance representation](https://github.com/mikroncoin/mikron_node/wiki/Amount-Balance-Representation)
+* Compact [balance representation](https://github.com/mikroncoin/mikron_node/wiki/Amount-Balance-Representation)
 * Continuous Genesis, 'Manna'
 * Blocks include creation time
 * Genesis block type is state block (not legacy open block)

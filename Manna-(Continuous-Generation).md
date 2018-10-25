@@ -1,0 +1,3 @@
+In the Mikron network the available MIKRON units are coming from the initial genesis block, and also by continuous generation called Manna.  New coins are continuously being created at a fixed rate.
+
+Continuously generated manna is created daily in the genesis account.  Manna is materialized only when there is a transaction on the account (send or receive), when the new amount since the last transaction is credited.

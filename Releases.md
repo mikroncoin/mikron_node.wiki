@@ -1,6 +1,9 @@
 (newest on top)
 
 
+**v0.4**  2018.10.26.  INCOMPATIBLE!  Manna generation, more compact amount representation.
+Protocol v 3 (3-3), blockstore v 12.
+
 **v0.3**  2018.10.11.  Minor changes: UPnP scan delayed startup, preconfigured peers and representatives in config, extra logs.
 Protocol v 2 (2-2), blockstore v 11.
 

@@ -1,10 +1,11 @@
 (newest on top)
 
 
-**v0.4**  2018.10.26.  INCOMPATIBLE!  Manna generation, more compact amount representation.
-Protocol v 3 (3-3), blockstore v 12.
 
-**v0.3**  2018.10.11.  Minor changes: UPnP scan delayed startup, preconfigured peers and representatives in config, extra logs.
+**[v0.4](https://github.com/mikroncoin/mikron_node/releases/tag/V0.4)**  2018.10.29.  INCOMPATIBLE!  Manna generation, more compact amount representation.
+Protocol **v 3** (3-3), blockstore **v 12**.
+
+v0.3  Not released  2018.10.11.  Minor changes: UPnP scan delayed startup, preconfigured peers and representatives in config, extra logs.
 Protocol v 2 (2-2), blockstore v 11.
 
 **v0.2**  2018.10.02.  Second alpha release, mikron network breaking changes (e.g. block creation time).  Breaking compared to v0.1.

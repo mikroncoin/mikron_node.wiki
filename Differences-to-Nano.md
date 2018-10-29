@@ -1,4 +1,7 @@
+**Mikron** is based on the [**Nano**](https://github.com/mikroncoin/mikron_node/wiki/About-Nano) digital currency, with fast and no-fee transactions, using a novel block-lattice architecture.  Differences between Mikron and Nano are summarized here:
+
 * Light node (Planned)
+* Optional Account comments and transaction comments (Planned)
 
 Objectives, philosophy:   
 * Different main objectives -- community building, reward system.

@@ -2,6 +2,9 @@
 
 
 
+**[v0.5](https://github.com/mikroncoin/mikron_node/releases/tag/V0.5)**  2018.10.31.  Version used for the launch of the livenet.
+Protocol **v 3** (3-3), blockstore **v 12**.
+
 **[v0.4](https://github.com/mikroncoin/mikron_node/releases/tag/V0.4)**  2018.10.29.  INCOMPATIBLE!  Manna generation, more compact amount representation.
 Protocol **v 3** (3-3), blockstore **v 12**.
 

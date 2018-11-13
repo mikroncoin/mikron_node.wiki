@@ -2,11 +2,11 @@
 
 **Check the node, through RPC, using curl (use different terminal or session)**
 
-    curl -g -d '{ "action": "block_count" }' '[::1]:7076'
+    curl -g -d '{ "action": "block_count" }' '[::1]:7043'
 
 **To stop node, use**   
 
-    curl -g -d '{ "action": "stop" }' '[::1]:7076'
+    curl -g -d '{ "action": "stop" }' '[::1]:7043'
 
 **Configure mikron_node as a service with systemd**   
 

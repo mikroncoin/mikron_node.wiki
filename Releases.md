@@ -1,6 +1,11 @@
 (newest on top)
 
 
+**[v1.0](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0)**  2018.11.20.  Launch version renamed to 1.0.
+Protocol **v 3** (3-3), blockstore **v 12**.
+
+**[v0.9](https://github.com/mikroncoin/mikron_node/releases/tag/v0.9)**  2018.11.15.  Version used for public launch, Wallet launch version v1.0.1.
+Protocol **v 3** (3-3), blockstore **v 12**.
 
 **[v0.5](https://github.com/mikroncoin/mikron_node/releases/tag/V0.5)**  2018.10.31.  Version used for the launch of the livenet.
 Protocol **v 3** (3-3), blockstore **v 12**.

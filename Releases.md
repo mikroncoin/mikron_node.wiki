@@ -1,6 +1,9 @@
 (newest on top)
 
 
+**[v1.0.1](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.1)**  2018.11.21.  Startup issue fix, Node exe is signed, some extra logs.
+Protocol **v 3** (3-3), blockstore **v 12**.
+
 **[v1.0](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0)**  2018.11.20.  Launch version renamed to 1.0.
 Protocol **v 3** (3-3), blockstore **v 12**.
 

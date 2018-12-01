@@ -1,5 +1,9 @@
 (newest on top)
 
+SSL setup fix
+
+**[v1.0.2](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.2)**  2018.12.01.  SSL setup fix (folders with non-ASCII characters).
+Protocol **v 3** (3-3), blockstore **v 12**.
 
 **[v1.0.1](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.1)**  2018.11.21.  Startup issue fix, Node exe is signed, some extra logs.
 Protocol **v 3** (3-3), blockstore **v 12**.

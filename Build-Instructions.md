@@ -48,6 +48,8 @@ Boost 1.66 is needed, source installation.
 
 CMake flag is needed in the form: -DBOOST_ROOT=c:\dir\boost.src\[boost]
 
+On Windows, also needed:  -DBoost_USE_STATIC_RUNTIME=ON
+
 # QT
 
 * Qt is needed for the wallet, but not for the node

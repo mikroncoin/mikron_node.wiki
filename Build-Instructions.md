@@ -36,7 +36,7 @@ Boost 1.66 is needed, source installation.
 * Inside [boost.src]
 * Run ./bootstrap.sh
 * Run ./b2 --prefix=[boost] --build-dir=[boost.build] link=static install
-* (Windows) An additional b2 option for static MSVC linking: runtime-link=static
+* (Windows) An additional b2 option for static MSVC linking: runtime-link=static (and for debug: runtime-debugging=on variant=debug)
 * (Windows) An additional b2 option for x64 builds: address-model=64
 
 ## Option 2	

@@ -113,12 +113,14 @@ To run a node on the beta network, set CMake variable: -DACTIVE_NETWORK=rai_beta
 
 # Sample CMake build commands
 
-* (Win64 Betanet Release)
-    cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIB=ON -DBUILD_SHARED_LIB=ON -G "Visual Studio 14 2015 Win64" -DRAIBLOCKS_GUI=ON -DBOOST_ROOT=c:\path\boost.src\[boost] -DIPHLPAPI_LIBRARY="c:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x64\IPHlpApi.Lib" -DWINSOCK2_LIBRARY="c:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x64\WS2_32.Lib" -DQt5_DIR=c:\Qt\5.11.1\msvc2015_64\lib\cmake\Qt5 -DACTIVE_NETWORK=rai_beta_network -DRAIBLOCKS_SIMD_OPTIMIZATIONS=ON -DCRYPTOPP_GENERATE_X64_MASM=ON -DCRYPTOPP_BOOL_SSE2_ASM_AVAILABLE=ON -DENABLE_AVX2=ON .
+* (Linux, Livenet, Release)
 
-* (Win64 Tests+Testnet Debug)
-    cmake -DCMAKE_BUILD_TYPE=Debug -DRAIBLOCKS_TEST=ON -DBUILD_SHARED_LIB=ON -DBUILD_SHARED_LIB=ON -G "Visual Studio 14 2015 Win64" -DRAIBLOCKS_GUI=ON -DBOOST_ROOT=c:\path\boost.src\[boost] -DIPHLPAPI_LIBRARY="c:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x64\IPHlpApi.Lib" -DWINSOCK2_LIBRARY="c:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x64\WS2_32.Lib" -DQt5_DIR=c:\Qt\5.11.1\msvc2015_64\lib\cmake\Qt5 -DACTIVE_NETWORK=rai_test_network -Dgtest_force_shared_crt=ON -DRAIBLOCKS_SIMD_OPTIMIZATIONS=ON -DCRYPTOPP_GENERATE_X64_MASM=ON -DCRYPTOPP_BOOL_SSE2_ASM_AVAILABLE=ON -DENABLE_AVX2=ON .
+cmake -DCMCAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIB=ON -DRAIBLOCKS_GUI=OFF -DBOOST_ROOT=/path/boost_1_66_0/[boost] -DACTIVE_NETWORK=rai_live_network -DRAIBLOCKS_SIMD_OPTIMIZATIONS=ON .
 
-* (Linux Betanet Release)
-    cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIB=ON -DBUILD_SHARED_LIB=ON -DRAIBLOCKS_GUI=ON -DBOOST_ROOT=/path/boost_1_66_0/[boost] -DACTIVE_NETWORK=rai_beta_network -DRAIBLOCKS_SIMD_OPTIMIZATIONS=ON .
+* (Win32, Betanet, Release, with SSL)
 
+cmake.exe -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIB=OFF -G "Visual Studio 14 2015" -DRAIBLOCKS_GUI=ON -DBOOST_ROOT=c:\path\boost.src[boost] -DIPHLPAPI_LIBRARY="c:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86\IPHlpApi.Lib" -DWINSOCK2_LIBRARY="c:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86\WS2_32.Lib" -DQt5_DIR=c:\Qt\5.11.1\msvc2015\lib\cmake\Qt5 -DACTIVE_NETWORK=rai_beta_network -DRAIBLOCKS_SIMD_OPTIMIZATIONS=ON -DCRYPTOPP_GENERATE_X64_MASM=ON -DCRYPTOPP_BOOL_SSE2_ASM_AVAILABLE=ON -DENABLE_AVX2=ON -DOPENSSL_ROOT_DIR="c:\Program Files (x86)\OpenSSL-Win32" -DRAIBLOCKS_SECURE_RPC=ON .
+
+* (Win64, Testnet, Debug)
+
+cmake.exe -DCMAKE_BUILD_TYPE=Debug -DRAIBLOCKS_TEST=ON -DBUILD_SHARED_LIB=ON -G "Visual Studio 14 2015 Win64" -DRAIBLOCKS_GUI=ON -DBOOST_ROOT=c:\path\boost.src[boost] -DBoost_USE_STATIC_RUNTIME=ON -DIPHLPAPI_LIBRARY="c:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x64\IPHlpApi.Lib" -DWINSOCK2_LIBRARY="c:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x64\WS2_32.Lib" -DQt5_DIR=c:\Qt\5.11.1\msvc2015_64\lib\cmake\Qt5 -DACTIVE_NETWORK=rai_test_network -Dgtest_force_shared_crt=ON .

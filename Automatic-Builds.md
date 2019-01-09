@@ -8,6 +8,10 @@ CI Tests (Linux), Mac build
 
 https://travis-ci.org/mikroncoin/mikron_node
 
+# GitLab
+
+https://gitlab.com/mikroncoin/mikron_node/pipelines
+
 # Docker 
 Docker repo:  mikroncoin/mikron-ci:latest
 

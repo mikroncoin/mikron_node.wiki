@@ -53,6 +53,10 @@ NodeID can be set to _an account already configured into the node_.  If no walle
     > ./mikron_node --set_node_id --wallet <wallet_id>
     Node ID set: mik_1587o7bqh1emp34j9h1jrefma7dea47kt7zgihqoguwq5k3fpnesd4myrife
 
+**Starting the node**
+
+    > ./mikron_node --daemon
+
 A --password option may be required as well, in case the wallet is password-protected.
 
 **Resetting the NodeID** -- will be set to a new random value

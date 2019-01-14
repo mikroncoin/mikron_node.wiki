@@ -15,15 +15,15 @@ sudo docker pull mikroncoin/mikron
 ### Running
 
 ```bash
-sudo docker run -d -p 7075:7075/udp -p 7075:7075 -p [::1]:7076:7076 -v ~:/root --restart=unless-stopped mikroncoin/mikron
+sudo docker run -d -p 7042:7042/udp -p 7042:7042 -p [::1]:7043:7043 -v ~:/root --restart=unless-stopped mikroncoin/mikron
 ```
 
 This command:
 
 * Starts the docker container as a daemon `-d`
-* Maps the network activity port `-p 7075:7075/udp`
-* Maps the bootstrapping TCP port `-p 7075:7075`
-* Maps the RPC control port to the local adapter only `-p [::1]:7076:7076`
+* Maps the network activity port `-p 7042:7042/udp`
+* Maps the bootstrapping TCP port `-p 7042:7042`
+* Maps the RPC control port to the local adapter only `-p [::1]:7043:7043`
 * Maps the host's home directory to the guest /root directory `~:/root`
 * Restarts the container if it crashes `--restart=unless-stopped`
 * Specifies the container to execute `mikroncoin/mikron`
@@ -32,13 +32,19 @@ This will put the data in a permanent location in your hosts's home directory, o
 
 ### Troubleshooting
 
-If you get `Error starting userland proxy: port is not a proto:IP:port: 'tcp:[:'.` or want to expose IPv4 port, use `-p 127.0.0.1:7076:7076`.
+If you get `Error starting userland proxy: port is not a proto:IP:port: 'tcp:[:'.` or want to expose IPv4 port, use `-p 127.0.0.1:7043:7043`.
 
 If you get `create ~: volume name is too short, names should be at least two alphanumeric characters.` replace the `~` with the full pathname such as `/Users/someuser`.
 
 ### Setting up a wallet and adding accounts
 
 You'll need the container ID for the following commands. You can get it with `sudo docker ps` e.g. `d9416b274092`. Replace `<CONTAINERID>` with that ID.
+
+Check number of blocks within node:
+
+```bash
+sudo docker exec <CONTAINERID> /usr/bin/mikron_node --debug_block_count
+```
 
 First create a new wallet:
 
@@ -67,13 +73,13 @@ You can use the RPC interface on the local host via `curl`.
 For example the version of the node:
 
 ```bash
-curl -d '{ "action" : "version" }' [::1]:7076
+curl -d '{ "action" : "version" }' [::1]:7043
 ```
 
 Or the blockcount:
 
 ```bash
-curl -d '{ "action" : "block_count" }' [::1]:7076
+curl -d '{ "action" : "block_count" }' [::1]:7043
 ```
 
 ### Updating
@@ -120,3 +126,4 @@ By editing ~/.bashrc to add the alias:
 * Running Mikron node
 * [NodeID handling](NodeID-Handling-(for-Node-Reward))
 * [Running as a service](Running-mikron_node-as-a-service-(Linux))
+* https://hub.docker.com/u/mikroncoin

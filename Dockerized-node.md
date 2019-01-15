@@ -123,7 +123,7 @@ By editing ~/.bashrc to add the alias:
 `alias mikronnode='sudo docker exec mikronnode /usr/bin/mikron_node'`
 
 ## See also:
-* Running Mikron node
+* [Running a node](Running-a-node)
 * [NodeID handling](NodeID-Handling-(for-Node-Reward))
 * [Running as a service](Running-mikron_node-as-a-service-(Linux))
 * https://hub.docker.com/u/mikroncoin

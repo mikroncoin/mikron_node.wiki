@@ -1,12 +1,14 @@
+**See also:** [Running a node](Running-a-node)
+
 **Prerequisite: mikron_node is available, configured, with RPC**
 
 **Check the node, through RPC, using curl (use different terminal or session)**
 
-    curl -g -d '{ "action": "block_count" }' '[::1]:7043'
+    curl -g -d '{ "action": "block_count" }' http://[::1]:7043
 
 **To stop node, use**   
 
-    curl -g -d '{ "action": "stop" }' '[::1]:7043'
+    curl -g -d '{ "action": "stop" }' http://[::1]:7043
 
 **Configure mikron_node as a service with systemd**   
 
@@ -40,10 +42,6 @@
 **To manage node, use RPC commands or CLI**  
 
 ***
-
-# See also:
-
-[Dockerized node](Dockerized-node)
 
 # Known issues  
 ## Error initiating bootstrap ... Too many open files

@@ -1,3 +1,5 @@
+**See also:** [Running a node](Running-a-node)
+
 # Sources
 
 Get the sources of mikron_node:

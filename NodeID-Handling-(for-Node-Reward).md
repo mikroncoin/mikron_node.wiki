@@ -1,3 +1,5 @@
+**See also:** [Running a node](Running-a-node)
+
 Each Mikron node has a **NodeID** -- this is used for node identity certification, and also in the Node Reward program (for reserves and payouts).  The NodeID is normally a **random** account number, but one has to set it if wishing to participate in the **Node Reward** program.  The NodeID is reported by each node to other nodes, so is is a public information -- have this in mind when setting it.
 
 The NodeID is stored in the local block store, and it is reported by nodes over the P2P protocol (handshake).

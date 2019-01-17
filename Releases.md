@@ -1,5 +1,14 @@
 (newest on top)
 
+**[v1.0.7](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.7)**  2018.12.20.  NodeID handling.
+Protocol **v 3** (3-3), blockstore **v 12**.
+
+**[v1.0.6](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.6)**  2018.12.10.  Static MSVC runtime.
+Protocol **v 3** (3-3), blockstore **v 12**.
+
+**[v1.0.4](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.4)**  2018.12.06.  Win32 crash fix.
+Protocol **v 3** (3-3), blockstore **v 12**.
+
 **[v1.0.3](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.3)**  2018.12.05.  Include nodeId, build fix.
 Protocol **v 3** (3-3), blockstore **v 12**.
 

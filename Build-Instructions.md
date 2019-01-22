@@ -117,7 +117,7 @@ To run a node on the beta network, set CMake variable: -DACTIVE_NETWORK=rai_beta
 
 * (Linux, Livenet, Release)
 
-cmake -DCMCAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIB=ON -DRAIBLOCKS_GUI=OFF -DBOOST_ROOT=/path/boost_1_66_0/[boost] -DACTIVE_NETWORK=rai_live_network -DRAIBLOCKS_SIMD_OPTIMIZATIONS=ON .
+cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIB=ON -DRAIBLOCKS_GUI=OFF -DBOOST_ROOT=/path/boost_1_66_0/[boost] -DACTIVE_NETWORK=rai_live_network -DRAIBLOCKS_SIMD_OPTIMIZATIONS=ON .
 
 * (Win32, Betanet, Release, with SSL)
 

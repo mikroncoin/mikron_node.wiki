@@ -1,5 +1,8 @@
 (newest on top)
 
+**[v1.0.8](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.8)**  2019.1.24.  CI/Docker; RPC send to self
+Protocol **v 3** (3-3), blockstore **v 12**.
+
 **[v1.0.7](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.7)**  2018.12.20.  NodeID handling.
 Protocol **v 3** (3-3), blockstore **v 12**.
 

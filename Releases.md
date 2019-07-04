@@ -1,5 +1,7 @@
 (newest on top)
 
+**[v1.0.11](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.11)**  2019.7.4.  Pre-Epoch2 release
+Protocol **v 3** (3-3), blockstore **v 12**.
 
 **[v1.0.10](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.10)**  2019.2.25.  RPC Enhancements for Explorer
 Protocol **v 3** (3-3), blockstore **v 12**.

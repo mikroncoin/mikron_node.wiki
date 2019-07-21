@@ -21,4 +21,5 @@ That depends on the type of Mikron software used:
 ### What happens if I don't upgrade?
 Once the Epoch2 is enabled, your node will split from the rest of the network, distancing further and further.  It will not see some newer block, it will be not possible to send and receive from other (upgraded) nodes.  However, no funds will be lost, with a later upgrade the node will sync with the network.  However, any blocks created during the split state will have undefined fate, so upgrading is strongly recommended.
 
-
+### Do I have to remove the old version first? (Can I keep my data directory?)
+The upgrade is an in-place upgrade, so you **don't** need to remove the old version first, you can install over it.  This way your data directory is preserved, with all the existing blocks in it.  (Note, however, that downgrading is not possible with preserving data, but you should not downgrade!)

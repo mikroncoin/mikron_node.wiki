@@ -1,5 +1,8 @@
 (newest on top)
 
+**[v2.0.0](https://github.com/mikroncoin/mikron_node/releases/tag/v2.0.0)**  2019.7.24.  Epoch2 release, Account Comment
+Protocol **v 4** (4-4), blockstore **v 13**.
+
 **[v1.0.11](https://github.com/mikroncoin/mikron_node/releases/tag/v1.0.11)**  2019.7.4.  Pre-Epoch2 release
 Protocol **v 3** (3-3), blockstore **v 12**.
 

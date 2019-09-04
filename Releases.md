@@ -1,5 +1,8 @@
 (newest on top)
 
+**[v2.0.2](https://github.com/mikroncoin/mikron_node/releases/tag/v2.0.2)**  2019.9.4. Signed Windows executable
+Protocol **v 4** (4-4), blockstore **v 13**.
+
 **[v2.0.0](https://github.com/mikroncoin/mikron_node/releases/tag/v2.0.0)**  2019.7.24.  Epoch2 release, Account Comment
 Protocol **v 4** (4-4), blockstore **v 13**.
 
